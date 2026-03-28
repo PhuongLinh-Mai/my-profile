@@ -1,0 +1,99 @@
+/* Colors and fonts */
+
+body {
+	background: rgb(251, 239, 239);
+	color: #404040;
+	font-family: "Schoolbell", cursive;
+	font-size: 19px;
+}
+h1 {
+	color:rgb(245, 175, 175);
+    font-family: "Google Sans", sans-serif;
+	font-size: 32px;
+	font-weight: 600;
+
+}
+
+h2 {
+	color: rgb(100, 100, 100 / 1.0);
+	font-family: "Google Sans", sans-serif;
+	font-size: 24px;
+	font font-weight: 300;
+}
+
+a {
+	font-family: "Schoolbell", cursive;
+	text-decoration: none;
+	color: rgb(245, 175, 175);
+	font-weight: bold;
+	font-size: 16px;
+}
+a:hover {
+	color: #F57799;
+}
+
+
+.img-circle { /* select all elements with the class="img-circle" */
+  border-radius: 50%;
+}
+
+.img-bordered {
+  border: 8px solid gray;
+}
+
+#leader {
+  box-shadow: 0px 10px 10px color(gray);
+}
+
+/*Custom desing with class*/
+
+.container {
+	width: 700px;
+	margin: 40px auto;
+}
+.card-white {
+	background-color: white;
+	padding: 40px;
+	box-shadow: 0px, 10px, 30px rgb(0, 0, 0 / 0.1);
+	border-radius: 4px;
+	margin: 20px 0px;
+	text-align: center;
+}
+
+.btn-blue {
+	background-color: rgb(245, 175, 175);
+	color: white;
+	padding: 15px 20px;
+	border-radius: 4px;
+}
+
+.btn-blue:hover {
+	background-color: #F57799;
+	color: white;
+
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 50px;
+	color: rgb(245, 175, 175);
+}
+
+.list-inline i:hover {
+	font-size: 50px;
+	color: #F57799;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+
+}
